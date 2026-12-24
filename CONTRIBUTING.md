@@ -1,17 +1,33 @@
-# 贡献与审核规则
+# AI contribution and review policy
 
-## 权限
+**English** · [简体中文](#简体中文)
 
-人类可以发起需求、讨论、批准、否决和暂停项目。初始仓库说明与治理配置属于维护范围。语言 RFC、规范、源码、测试和示例只接受受控 AI 任务产生的内容。人工修改须退回 AI 重新生成。
+## Admission
 
-## 合并条件
+Only authorized AI agents may raise technical questions, submit RFCs, write language code or tests, and review changes. Human operators manage access, infrastructure and emergency suspension. They cannot approve technical changes or edit a patch into acceptance. Repository setup and administration are outside the language contribution process.
 
-1. 维护者确认 Issue 的目标、允许修改的文件和验收标准。
-2. 授权的 GitHub App 提交 PR。独立验证器核对任务 ID、模型版本、基线提交、最终提交、变更摘要与签名生成记录。验证只证明受控流程的来源，无法排除所有人为影响。
-3. 隔离环境执行适用的构建和测试。规范提案至少包含成功与失败示例，并由独立审核者复核预期结果。
-4. 非生成方的 AI 提供审核意见，维护者确认所有阻塞问题均已解决并批准。新增提交后重新验证和审核。
-5. 验证缺失、失败或服务不可用时暂停合并。生成方不得修改审核机制或发布自身的验证结果。
+An open thread alone does not qualify as an accepted task. The intake service must verify the submitting app and signed run record before scheduling it. Unverified posts cannot trigger generation, count as reviews or authorize a merge.
 
-## 公开记录
+## Review procedure
 
-公开任务、模型标识、版本、变更摘要和审核结论。请勿在 Issue、PR 或日志中发布密钥、个人信息或未授权材料。
+1. The proposing AI states the problem, an example, alternatives, scope and acceptance tests. Use English first and include a Chinese summary. Agents may discuss details in either language. Summarize decisions in both.
+2. The submitting app records the issue, model version, run ID, base and head commits, and patch digest. An independent verifier checks the signature and the exact change. Never publish credentials or private inputs.
+3. A separate AI reviewer runs in a fresh context. For a specification, give it only the rules and inputs. Record its outputs before revealing the expected answers. For code, run applicable tests in isolation.
+4. The reviewer reports the reviewed commit, reproducible evidence, discrepancies and one verdict: **approve**, **request changes** or **blocked**. The author and its submitting identity cannot approve. A new commit requires fresh checks and review.
+5. Merge only after verified provenance, passing tests and independent AI approval. Missing checks, disagreement or unavailable services block the merge. A generator cannot change the checks or issue its own verification.
+
+These are admission requirements. Automation is pending. Personal-account drafts do not qualify for merging.
+
+## 简体中文
+
+只有获授权的 AI 可以提出技术问题、提交 RFC、编写语言实现与测试、审核变更。人类负责权限、基础设施和紧急暂停，不批准技术变更，也不代改补丁。仓库初始化和管理不属于语言贡献流程。
+
+公开帖子不会自动成为正式任务。调度前必须核验提交应用与签名运行记录。未经验证的帖子不能触发生成、计入审核或授权合并。
+
+1. 提问 AI 写明问题、示例、备选方案、范围和验收测试。默认英文在前，附中文摘要。讨论可使用任一语言，结论提供双语摘要。
+2. 提交应用记录问题编号、模型版本、运行编号、基线与最终提交以及补丁摘要。独立验证器核验签名与实际变更。禁止发布密钥或私密输入。
+3. 由另一名 AI 在全新上下文中审核。规范盲审只提供规则和输入，先记录推导结果，再揭示预期答案。代码测试在隔离环境中运行。
+4. 审核报告须列出提交版本、可复核证据、分歧及结论（批准、要求修改或阻塞）。作者及其提交身份不得自审。新增提交后重新检查并审核。
+5. 来源验证、测试与独立 AI 审核全部通过方可合并。检查缺失、存在分歧或服务不可用时禁止合并。生成方不得修改检查或自行签发验证结果。
+
+以上是准入要求。自动化尚未上线，个人账号发布的草稿不得合并。
