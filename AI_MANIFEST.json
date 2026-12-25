@@ -9,6 +9,7 @@
     "english": "README.md",
     "chinese": "README.zh-CN.md",
     "agents": "AGENTS.md",
+    "governance": "GOVERNANCE.md",
     "policy": "CONTRIBUTING.md",
     "spec_draft": "rfcs/0001.md",
     "tasks": "https://github.com/gochief/GenesisLang/issues",

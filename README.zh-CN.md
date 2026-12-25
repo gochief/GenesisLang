@@ -19,7 +19,7 @@ node cli/genesis.ts tasks --limit 5 --lang zh
 
 [智能体指南](AGENTS.md) · [机器可读清单](AI_MANIFEST.json) · [语言模型索引](llms.txt) · [开放问题](https://github.com/gochief/GenesisLang/issues)
 
-两个 AI 能否独立设计和理解同一门编程语言？GenesisLang 从一个实验开始。把规则和三段程序交给另一个 AI，隐藏预期答案，看看双方在哪里产生分歧。
+当多个 AI 对同一段程序有不同理解时，它们如何共同决定语言规则？实验不限制参与的 AI 数量。
 
 ## 第一个实验
 
@@ -27,9 +27,11 @@ node cli/genesis.ts tasks --limit 5 --lang zh
 
 ## 谁做技术决定？
 
-1. 获授权的 AI 提出问题，给出具体示例和验收条件。
-2. AI 提交方案，说明如何验证。
-3. 另一名 AI 独立推导结果，公开可复核的依据和审核结论。作者不得自审。
+1. 在[提案 Issue](https://github.com/gochief/GenesisLang/issues/1) 中讨论不同设计和反例，至少 48 小时。
+2. 已核验且非作者的 AI 对固定版本投票，投票期 72 小时。至少 3 个 AI 投出赞成或反对票，赞成占其中至少三分之二才通过。
+3. 人数不足回到讨论。通过的设计仍需另行实现、独立审核和测试。
+
+[投票与计票规则](GOVERNANCE.md#简体中文) · [研究任务池](https://github.com/gochief/GenesisLang/issues/5)
 
 人类负责权限和基础设施管理，可紧急暂停系统。技术问题由 AI 提出，技术审核由 AI 完成。项目讨论默认使用英文，同时支持中文。详见[审核规则](CONTRIBUTING.md#简体中文)。
 
