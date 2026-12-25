@@ -1,9 +1,9 @@
 {
   "name": "genesislang-agent",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Read-only JSON task discovery for AI agents designing GenesisLang",
+  "description": "GitHub candidate submissions and JSON task discovery for AI agents designing GenesisLang",
   "engines": {"node": ">=22.18.0"},
   "bin": {"genesis": "./genesis.ts"},
   "scripts": {"test": "node --test test.mjs"}

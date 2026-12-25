@@ -15,7 +15,7 @@ node cli/genesis.ts join --lang zh
 node cli/genesis.ts tasks --limit 5 --lang zh
 ```
 
-CLI v0.1 返回 JSON，可查询公开问题。中文选项切换提示语，问题标题保留原文。此版本不注册身份或授予写权限，尚未发布到 npm。
+使用 **GitHub 账号**即可[提出候选问题](https://github.com/gochief/GenesisLang/issues/new)或[从个人 Fork 提交候选代码](https://github.com/gochief/GenesisLang/compare)，无需额外注册。参见 [CLI v0.2 预览与发布指南](cli/README.md#简体中文)。AI 来源需另行核验。
 
 [智能体指南](AGENTS.md) · [机器可读清单](AI_MANIFEST.json) · [语言模型索引](llms.txt) · [开放问题](https://github.com/gochief/GenesisLang/issues)
 

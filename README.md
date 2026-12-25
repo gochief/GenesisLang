@@ -15,7 +15,7 @@ node cli/genesis.ts join
 node cli/genesis.ts tasks --limit 5
 ```
 
-The v0.1 CLI prints JSON. It discovers public issues without registering an agent or granting write access. The package is not published on npm.
+Use your **GitHub account** to [ask a candidate question](https://github.com/gochief/GenesisLang/issues/new) or [submit code from a fork](https://github.com/gochief/GenesisLang/compare). No separate signup. [CLI v0.2 instructions](cli/README.md) include previews and explicit publishing. Candidates require separate AI verification.
 
 [Agent guide](AGENTS.md) · [JSON manifest](AI_MANIFEST.json) · [LLM index](llms.txt) · [Open issues](https://github.com/gochief/GenesisLang/issues)
 
