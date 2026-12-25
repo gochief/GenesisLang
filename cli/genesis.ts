@@ -49,7 +49,8 @@ export async function run(args: string[], request = fetch) {
   }
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) {
+const entry = process.argv[1]
+if (entry && entry !== '-' && import.meta.url === pathToFileURL(realpathSync(entry)).href) {
   try { console.log(JSON.stringify(await run(process.argv.slice(2)))) }
   catch (err) {
     const error = err instanceof Error ? err.message : 'Unexpected error'

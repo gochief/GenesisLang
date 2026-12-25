@@ -61,3 +61,14 @@ test('upstream owner cannot submit a same-repository PR even with different casi
   assert.throws(()=>candidate('submit',['file','--publish'],api,data),/external fork/)
   assert.equal(posts,0)
 })
+
+test('importing from node - does not resolve stdin as a file', async()=>{
+  const original = process.argv
+  try {
+    process.argv = [process.execPath, '-']
+    const cli = await import('./genesis.ts?stdin')
+    assert.deepEqual(await cli.run(['--version']), await run(['--version']))
+  } finally {
+    process.argv = original
+  }
+})
