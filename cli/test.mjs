@@ -54,3 +54,10 @@ test('publish only to candidate endpoints',()=>{
     assert.equal(candidate(command,['file','--publish'],api,input).status,'candidate')
   }
 })
+test('upstream owner cannot submit a same-repository PR even with different casing',()=>{
+  let posts=0
+  const api=(path,payload)=>{if(payload) posts++; return {login:'gochief'}}
+  const data=()=>JSON.stringify({...JSON.parse(input()),head:'GoChief:codex/agent-cli'})
+  assert.throws(()=>candidate('submit',['file','--publish'],api,data),/external fork/)
+  assert.equal(posts,0)
+})

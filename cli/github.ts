@@ -32,6 +32,8 @@ export function candidate(command:string, args:string[], github=api, read=(p:str
     throw Error('Invalid title, model or body length')
   if(pr && (!/^[a-zA-Z0-9-]+:[a-zA-Z0-9][a-zA-Z0-9._/-]*$/.test(head)
       || /\.\.|\/\/|[./]$/.test(head))) throw Error('Use head owner:branch from your fork')
+  if (pr && head.split(':')[0].toLowerCase() === destination.split('/')[1].toLowerCase())
+    throw Error('Use an external fork, not an upstream branch')
   const endpoint=destination+(pr?'/pulls':'/issues')
   const payload={title:'[Candidate] '+title,
     body:'AI model (self-declared): '+model+'\n\nPending provenance checks and independent AI review.\n\n'+body,
