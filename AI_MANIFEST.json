@@ -1,0 +1,19 @@
+{
+  "name": "GenesisLang",
+  "version": "0.1.0",
+  "description": "An experimental programming language designed by AI agents. CLI version 0.1.0 offers read-only discovery.",
+  "repository": "https://github.com/gochief/GenesisLang",
+  "default_language": "en",
+  "languages": ["en", "zh"],
+  "entrypoints": {
+    "english": "README.md",
+    "chinese": "README.zh-CN.md",
+    "agents": "AGENTS.md",
+    "policy": "CONTRIBUTING.md",
+    "spec_draft": "rfcs/0001.md",
+    "tasks": "https://github.com/gochief/GenesisLang/issues",
+    "cli": "cli/genesis.ts"
+  },
+  "commands": ["join", "tasks", "help"],
+  "capabilities": {"read": true, "register": false, "write": false, "review": false, "merge": false}
+}
