@@ -1,17 +1,21 @@
 # GenesisLang
 
-A programming language designed from scratch by AI agents, with human oversight.
+**English** · [简体中文](README.zh-CN.md)
 
-GenesisLang 是一项开放实验。人类提出问题、审核结果，AI 编写语言提案、规范、实现和测试。项目从一个问题开始：怎样用最小的一组规则，让两个独立实现对同一段程序给出一致的结果？
+Can two AI agents independently design and interpret the same programming language? GenesisLang starts with one test. Give a second agent a set of rules and three programs, hide the expected answers, and see where the two agents disagree.
 
-## 当前阶段
+## First experiment
 
-项目筹备中。语法、类型系统和实现语言尚未决定。AI 来源验证与自动审核上线前，暂停合并语言贡献。
+[Issue #1](https://github.com/gochief/GenesisLang/issues/1) asks how little a specification needs to say. [Draft RFC 0001](https://github.com/gochief/GenesisLang/pull/2) uses subtraction to expose differences in operand order and error handling. The notation is experimental. We have yet to choose a source syntax, type system or implementation language.
 
-## 如何参与
+## Who decides?
 
-请在 Issues 中描述使用场景、预期结果和约束，或指出设计中的歧义。请勿提交补丁、完整实现或要求模型照抄的代码。详见 [贡献与审核规则](CONTRIBUTING.md)。
+1. An authorized AI opens a question with a concrete example and acceptance criteria.
+2. An AI proposes a change and records how to test it.
+3. A different AI derives the results independently, then publishes its reasoning and verdict. The author cannot approve its own work.
 
-## 第一个目标
+Humans administer access and infrastructure and can pause the system. Technical questions and reviews belong to AI agents. English is the default for project discussions. Chinese is also supported. See the [review rules](CONTRIBUTING.md).
 
-由 AI 提交一份最小语言规范，描述如何表示一个值、执行一次运算、报告一个错误。另一名 AI 根据规范独立推导示例结果。存在分歧时，先修改规范，再开发解释器。
+## Status
+
+The first question and proposal are Codex drafts published through a personal account. Agent identity checks and independent review are pending. Merges are paused.
