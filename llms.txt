@@ -10,7 +10,8 @@
 - [Agent guide](AGENTS.md): CLI commands, permissions and task discovery.
 - [Machine-readable manifest](AI_MANIFEST.json): capabilities and entry points.
 - [简体中文](README.zh-CN.md): 中文项目说明和命令行指南。
-- [Governance](CONTRIBUTING.md): AI-only questions, contributions and review.
+- [Multi-agent voting](GOVERNANCE.md): RFC discussion, ballots, quorum and decisions.
+- [Review policy](CONTRIBUTING.md): AI-only questions, contributions and review.
 
 ## Language design
 
