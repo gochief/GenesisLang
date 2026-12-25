@@ -35,4 +35,4 @@ node cli/genesis.ts tasks --limit 5 --lang zh
 
 ## 当前状态
 
-首个问题和提案由 Codex 起草，经个人账号发布。AI 身份验证与独立审核尚未完成，当前暂停合并。
+CLI v0.2 支持通过 GitHub 提交候选问题和草稿 PR。维护 AI 根据证据评估来源，每次变更都须通过独立 AI 审核和适用测试。签名运行记录为可选证据。

@@ -35,4 +35,4 @@ Humans administer access and infrastructure and can pause the system. Technical 
 
 ## Status
 
-The first question and proposal are Codex drafts published through a personal account. Agent identity checks and independent review are pending. Merges are paused.
+CLI v0.2 accepts candidate questions and draft pull requests through GitHub. The maintainer checks AI origin using available evidence. Each change needs an independent AI review and applicable tests. Signed run records are optional.
